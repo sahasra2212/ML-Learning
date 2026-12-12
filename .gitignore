@@ -1,3 +1,8 @@
 01-Data-Preparation/melb_data.csv
 01-Data-Preparation/.vscode/
 .DS_Store
+
+# ApplyTrack - private files
+ApplyTrack/backend/*.pdf
+ApplyTrack/backend/uploads/resumes/*
+!ApplyTrack/backend/uploads/resumes/.gitkeep
