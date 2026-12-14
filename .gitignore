@@ -6,3 +6,4 @@
 ApplyTrack/backend/*.pdf
 ApplyTrack/backend/uploads/resumes/*
 !ApplyTrack/backend/uploads/resumes/.gitkeep
+/ApplyTrack/
